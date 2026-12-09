@@ -25,11 +25,11 @@ The project was developed using an existing tutorial as a starting point, which 
 
 | Component | Arduino pin |
 | --- | --- |
-| LED | Add pin connections |
-| Active Buzzer | Add pin connections |
-| Pushbutton | Add pin connections |
-| LCD display | Add pin connections |
-| IR receiver | Add pin connections |
+| LED | D13 |
+| Active Buzzer | D10 |
+| Pushbutton | D7 |
+| LCD display | D2, D3, D4, D5, D11, D12 |
+| IR receiver | D6 |
 
 ## 4. Acknowledgments
 
